@@ -1,0 +1,26 @@
+1/
+
+As the number of hidden nodes increases, the model gains the capacity to learn more complex patterns.
+Initially, accuracy improves, but after a certain point, it may overfit the training data or bring little improvement.
+In the beginning (with fewer nodes), the model struggles to learn, so the cost is high and the accuracy is low.
+Cost is decrecsing up to some point.
+
+2/
+
+| Hidden Units | Accuracy (%) |
+| ------------ | ------------ |
+| 1            | 67.5         |
+| 2            | 67.25        |
+| 3            | 90.75        |
+| 4            | 91.5         |
+| 5            | 91.25        |
+| 20           | 91.25        |
+| 50           | 90.25        |
+| 100          | 90.75        |
+
+1,2 Hidden units - model underfits and Low accuracy.
+3-5 Hidden units - Big accuracy improvement, Decision boundry is clear and simple.
+20-100 Hidden units - Accuracy stabilizes, Adding more hidden units provides little to no gain, Decision boundry is getting complex.
+		      May also start to overfit or get stuck due to lack of regularization.
+
+
